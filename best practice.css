@@ -1,0 +1,125 @@
+    *{ scroll-behavior: smooth;}
+    body{ margin: 0; background-color: rgb(214, 97, 243);}
+    
+    h1{ display: flex;justify-content: center; color: rgb(250, 246, 211);font-size: 45px;}
+
+    .about-nav{  display: flex;justify-content: flex-end;padding:5px 15px 5px 0;height: 60px; background-color:rgb(51, 50, 50); align-items: center; border-top: 1px  solid white; border-bottom: 1px  solid white; box-shadow:0 0 10px ;}
+
+    .about-nav p a { padding: 10px;color: aliceblue; font-weight: 600;font-size: 22px;text-decoration: none; }
+
+    /* page one ------------- */
+
+    .page1{ margin: 50px 25px; background-color:#974d94;border: #742390;border-radius: 15px;height:500px;display: flex; justify-content: center;box-shadow: 0px 0px 5px 0px  black;}
+
+    .page1:hover{ background-color: #a935cf;}
+    
+    #head-ab{ padding:30px 25px 0 30px;}
+
+    .page1{ justify-content: space-around;}
+
+    .about-image{ width:300px; height: auto; border: 5px solid rgb(214, 69, 233); border-radius: 60%;box-shadow: 10px 10px 25px black;}
+
+    .about-me{ align-self: center;}
+
+    /*   ----------------- font design --------------- */
+
+    .about-me h3{ font-size: 35px; text-align: center; color: #e1acf3;}
+    .about-me p { font-size: 20px;letter-spacing: 7px; font-weight: 600;}
+    .design{ text-align: center; background-color: #dd9df3; color: black; border-radius: 25px;}
+    #head-ab{ color:#f5ddfd; font-size: 35px;}
+
+    /*------------------------------------------------*/
+
+    .about-img{ align-self: center; }
+
+    /*-------------------------------- PAGE 2 -------------------------------------------------*/
+    .page2{display: flex;justify-content: center;}
+
+    #skills{color:#f5ddfd; font-size: 35px;padding:30px 0 0 35px;}
+
+   .skill-contain{ display: flex; justify-content: space-between; flex-wrap: wrap; background-color: #974d94; width:750px;height: auto; border-radius: 5px;padding: 20px; margin:45px 20px; border:1px solid #974d94; box-shadow: 0px 0px 5px 0px  black;}
+
+   .skill-contain:hover{ background-color:#a935cf;}
+
+
+    /* first box */
+
+    .front-end{ display: flex; font-size: 20px; font-weight: 800; width: 50%;justify-content: center;border-bottom: 1px solid #e1acf3;}
+    .f-sec-1 p{ padding-bottom: 5px;}
+    .f-sec-2 p{ padding-top: 25px; padding-left: 50px;}
+    
+
+    /* second box */
+
+    .back-end{ display: flex; font-size: 20px; font-weight: 800; width: 50%; justify-content: center;border-bottom: 1px solid #e1acf3}
+
+    .b-sec-1{ padding-bottom:5px;}
+
+    .b-sec-2{ padding-top:21px;padding-left: 50px; ;}
+
+    /* third box  */
+
+    .f-e-lib{ width: 50%;font-size: 25px; font-weight: 800;text-align: center;}
+    
+
+    /* fourth box */
+
+    .b-e-lib{ width: 50%;font-size: 25px; font-weight: 800;text-align: center;}
+
+    /* foooter plat */
+
+    footer{ margin: 25px; padding:15px;}
+
+    /*----------------- page3 --------------*/
+
+    #platform{ display: flex;justify-content: space-around;padding-bottom:10px; width:25%;flex-direction: column;font-size:19px;}
+
+    .copy{ text-align:center; margin: 10px; width: 100%; margin-bottom: 0;padding-bottom: 0; padding-top: 15px;}
+
+    .fa-youtube:hover{color: white; }
+
+    .fa-envelope:hover{ color:white;}
+
+    .fa-linkedin:hover{ color: white;}
+
+    .fa-facebook:hover{ color: white;}
+
+    /*   form design  */
+    .plat-in-box{ display: flex;justify-content: space-between; margin-bottom:50px;}
+
+    .form-page{ background-color:#974d94e8 ; width: 400px; border-radius: 5px;}
+
+    .form-head{ padding: 15px; text-align: center;border-bottom: 1px solid #e1acf3;}
+
+    small{ margin:0; font-size:.9rem; color: white; font-weight: 500;}
+    .mail-head{margin: 0; font-size:30px; padding-bottom: 5px;color: #dd9df3;}
+
+    .form-input{ padding: 15px; display: flex;justify-content: space-around; flex-wrap:wrap ;}
+
+    .half-width{ border: 1px solid #e1acf3; border-radius:5px; padding:5px;width: 45%;margin: 5px 0 5px 0; display: flex; justify-content: space-between;}
+
+    label{ color:#dd9df3;}
+    
+    .message-input{ width: 100%; margin: 10px;}
+    .message-input-box{ width: 75%; border: #742390; border-radius:5px; font-size:15px; background-color: #dd9df3; display: flex; justify-content:flex-start;height:50px;}
+    .message{ width: 100%; padding:5px;}
+
+    .box-center{display: flex;justify-content:center;}
+
+    .message-btn{ border: 1px solid #e1acf3; background-color:#dd9df3; margin: 5px; font-size: 16px; border-radius:5px; font-weight:600;padding:3px 5px 3px 5px; width:50px; }
+
+    .button{ width: 100%; display: flex; justify-content: flex-end; padding-right:15px;margin-top: 10px;}
+
+    footer{ margin-bottom: 0;}
+
+    
+
+
+
+  
+
+      
+
+
+
+      
